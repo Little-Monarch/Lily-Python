@@ -38,10 +38,3 @@ python3 Lily.py --frame 12.0 frame_12s.png
 ## Aperçu
 
 ![Aperçu](Imgs/preview.png)
-
-## Installation
-
-```bash
-pip install pygame
-python3 Lily.py
-```
